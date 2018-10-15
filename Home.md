@@ -1,6 +1,7 @@
 ### Authors in the Driver's Seat: Fast, Consistent, Computable Phenotype Data and Ontology Production
 
-**To sign up to help us evaluate the software prototypes or become a project advisor, please access https://docs.google.com/spreadsheets/d/1dt7gwxlrJDNz83LEEwDvV-KfvAZg7l6wi6jeRH6AhVk/edit?usp=sharing **
+**To sign up to help us evaluate the software prototypes or become a project advisor, please access **
+**https://docs.google.com/spreadsheets/d/1dt7gwxlrJDNz83LEEwDvV-KfvAZg7l6wi6jeRH6AhVk/edit?usp=sharing **
 
 Modern evolutionary research requires organism character data from multiple branches of the Tree of Life, but the majority of such data are in a “legacy” format that computers can not use. Highly trained postdoc scientists are employed to manually convert them. By one estimate one year’s worth of English biomedical journal publications alone would take a full-time postdoc over 30 years to convert. This manual process is fundamentally problematics for three reasons: First, it does not stop the continued publication of character descriptions in the legacy format. Second, it takes time away from highly trained scientists and preventing them from making new and more important discoveries. Third, it does not address the fundamental causes of large differences (~ 40%) in the data converted by different scientists, resulting in less useful data. This project will investigate a transformative approach that solves the problem at its root, by enabling authors of biodiversity works to directly produce computable data at the time of publication, eliminating the need for subsequent post-publication data conversion. Scientists will be able to direct use the published data in the new format to address grand conservation, environmental, or medical challenges facing humankind today.
 
@@ -8,6 +9,7 @@ This research has great potential to solve the phenotype data production problem
 
 Project duration: July 2017 - Jun 2020. 
 
-**To sign up to help us evaluate the software prototypes or become a project advisor, please access https://docs.google.com/spreadsheets/d/1dt7gwxlrJDNz83LEEwDvV-KfvAZg7l6wi6jeRH6AhVk/edit?usp=sharing **
+**To sign up to help us evaluate the software prototypes or become a project advisor, please access **
+**https://docs.google.com/spreadsheets/d/1dt7gwxlrJDNz83LEEwDvV-KfvAZg7l6wi6jeRH6AhVk/edit?usp=sharing **
 
 Contact hongcui@email.arizona.edu for more information or to share ideas.
